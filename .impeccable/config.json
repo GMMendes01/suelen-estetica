@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "landing-suelen-estetica/index.html"
+        ],
+        "createdAt": "2026-12-23T22:30:05.159Z",
+        "reason": "cream/gold follows the client's own logo (gold monogram on white marble) seen on her Instagram; not a reflex default"
+      }
+    ]
+  }
+}
